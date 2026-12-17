@@ -482,5 +482,6 @@ $RECYCLE.BIN/
 *.swp
 
 # SQLite database
+*.db
 *.db-shm
 *.db-wal
