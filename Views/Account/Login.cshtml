@@ -1,0 +1,16 @@
+﻿<div class="card shadow-sm mx-auto" style="max-width:24rem">
+    <div class="card-body p-4">
+        <h1 class="h4 mb-3">Sign in to the Trial Portal</h1>
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-danger">@ViewBag.Error</div>
+        }
+        <form asp-action="Login" method="post">
+            <label class="form-label" for="username">Username</label>
+            <input class="form-control mb-3" id="username" name="username" required />
+            <label class="form-label" for="password">Password</label>
+            <input class="form-control mb-3" id="password" name="password" type="password" required />
+            <button class="btn btn-primary w-100">Sign in</button>
+        </form>
+    </div>
+</div>

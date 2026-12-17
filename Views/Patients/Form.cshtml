@@ -1,0 +1,23 @@
+﻿@model Patient
+@{
+    var edit = ViewBag.IsEdit == true;
+}
+<h1 class="h3 mb-3">@(edit ? "Edit patient" : "Register patient")</h1>
+<form asp-action="@(edit ? "Edit" : "Create")" asp-route-id="@(edit? Model.PatientId: null)" method="post" class="card card-body" style="max-width:36rem">
+    @foreach (var field in new[] { "PatientId", "FirstName", "LastName", "Email", "Phone" })
+    {
+    <label class="form-label" for="@field">@Html.DisplayName(field)</label>
+    @Html.TextBox(field, null, edit && field == "PatientId"
+        ? (object)new { @class = "form-control", @readonly = "readonly" }
+        : new { @class = "form-control" })
+    <div class="text-danger mb-2">@Html.ValidationMessage(field)</div>
+        }
+    <label class="form-label" asp-for="Trial"></label>
+    <select class="form-select" asp-for="Trial" asp-items="@(new SelectList(PatientStore.Trials))">
+        <option value="">Choose a trial</option>
+    </select>
+    <span class="text-danger mb-2" asp-validation-for="Trial"></span>
+    <label class="form-label" asp-for="Status"></label>
+    <select class="form-select mb-3" asp-for="Status" asp-items="@(new SelectList(PatientStore.Statuses))"></select>
+    <button class="btn btn-primary">Save patient</button>
+</form>

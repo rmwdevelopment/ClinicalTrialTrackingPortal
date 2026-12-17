@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\migrations\\20261217104448_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:migrations\\20261217104448_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\views\\patients\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:views\\patients\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\views\\patients\\form.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:views\\patients\\form.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\views\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:views\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|c:\\saadcapstone\\clinicaltrialtrackingportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4C7E310-2F19-C99D-F0F5-0E0460B7C9E6}|ClinicalTrialTrackingPortal.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261217104448_InitialCreate.cs",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Migrations\\20261217104448_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261217104448_InitialCreate.cs",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Migrations\\20261217104448_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20261217104448_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:45:57.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:38:02.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PatientsController.cs",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "Controllers\\PatientsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:37:42.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:34:34.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:32:48.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-17T10:33:55.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:29:30.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Patients\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Patients\\Index.cshtml",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Patients\\Index.cshtml",
+              "RelativeToolTip": "Views\\Patients\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-17T10:29:26.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Patients\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Patients\\Index.cshtml.cs",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Patients\\Index.cshtml.cs",
+              "RelativeToolTip": "Views\\Patients\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:29:25.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form.cshtml.cs",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Patients\\Form.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Patients\\Form.cshtml.cs",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Patients\\Form.cshtml.cs",
+              "RelativeToolTip": "Views\\Patients\\Form.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:29:24.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "Models\\Patient.cs",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Models\\Patient.cs",
+              "RelativeToolTip": "Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:25:55.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:29:22.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-17T10:29:21.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-17T10:06:05.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\SAADCapstone\\ClinicalTrialTrackingPortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-17T10:04:12.764Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

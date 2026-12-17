@@ -1,0 +1,15 @@
+﻿@model List<Patient>
+<h1 class="h3 mb-3">Enrollment dashboard</h1>
+<div class="row g-3 mb-4">
+    @foreach (var status in PatientStore.Statuses)
+    {
+        <div class="col-6 col-md-3">
+            <div class="card">
+                <div class="card-body">
+                    <div class="display-6">@Model.Count(p => p.Status == status)</div>@status
+                </div>
+            </div>
+        </div>
+    }
+</div>
+<a class="btn btn-primary" asp-controller="Patients" asp-action="Create">Register patient</a>

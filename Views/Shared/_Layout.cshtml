@@ -1,0 +1,36 @@
+﻿@{
+    var signedIn = User.Identity?.IsAuthenticated == true;
+    var page = ViewContext.RouteData.Values["controller"]?.ToString();
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Splash Clinical</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="@(signedIn ? "shell" : "signin")">
+        @if (signedIn)
+        {
+            <nav class="side">
+                <div class="brand">Splash Clinical</div>
+                <a asp-controller="Home" asp-action="Index" aria-current="@(page == "Home" ? "page" : null)">Dashboard</a>
+                <a asp-controller="Patients" asp-action="Index" aria-current="@(page == "Patients" ? "page" : null)">Patients</a>
+                <form asp-controller="Account" asp-action="Logout" method="post">
+                    <button>Sign out</button>
+                </form>
+            </nav>
+        }
+        <main class="@(signedIn ? "" : "panel")">
+            @if (TempData["Message"] != null)
+            {
+                <div class="notice" role="status">@TempData["Message"]</div>
+            }
+            @RenderBody()
+        </main>
+    </div>
+</body>
+</html>
